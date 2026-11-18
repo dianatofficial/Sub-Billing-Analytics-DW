@@ -23,7 +23,7 @@ PG_HOST = os.getenv("PG_HOST", "localhost")
 PG_PORT = int(os.getenv("PG_PORT", "5432"))
 PG_DB = os.getenv("PG_DB", "saas_dw")
 PG_USER = os.getenv("PG_USER", "dw_admin")
-PG_PASSWORD = os.getenv("PG_PASSWORD", "dw_secure_password_2025")
+PG_PASSWORD = os.getenv("PG_PASSWORD", "change_me_local_only")
 
 # Simulation timeframe and volume
 SIMULATION_START_DATE = "2023-01-01"

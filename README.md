@@ -230,8 +230,8 @@ make test
 ```bash
 make docker-up
 ```
-- PostgreSQL available on `localhost:5432` (`db: saas_dw`, `user: dw_admin`, `password: dw_secure_password_2025`)
-- pgAdmin available on `http://localhost:5050` (`login: dianatofficial9@gmail.com`)
+- PostgreSQL available on `localhost:5432` (`db: saas_dw`, `user: dw_admin`, `password: change_me_local_only` by default; override with `POSTGRES_PASSWORD` (compose) and `PG_PASSWORD` (pipeline), and keep both equal)
+- pgAdmin available on `http://localhost:5050` (`login: admin@example.com` by default; override with `PGADMIN_EMAIL` / `PGADMIN_PASSWORD`)
 
 ---
 
